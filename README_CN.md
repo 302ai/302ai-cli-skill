@@ -268,7 +268,7 @@ claude skill update github:302ai/302ai-cli-skill/.claude/skills/302ai-cli
 ### 步骤 2：升级 CLI 包
 
 ```bash
-pip install cli_302ai==1.0.2b2 --upgrade
+pip install cli_302ai==1.0.5 --upgrade
 ```
 
 > ⚠️ **关键：** 两步都是必需的。仅更新 skill 不会启用 3D、搜索或 Song 等新模块。CLI 包版本必须与 skill 版本匹配。

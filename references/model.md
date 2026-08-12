@@ -24,7 +24,7 @@ List all supported models for a type.
 302ai model list <kind>
 ```
 
-- `kind`: One of `t2v`, `i2v`, `t2i`, `i2i`, `stt`, `song`
+- `kind`: One of `t2v`, `i2v`, `t2i`, `i2i`, `t23d`, `i23d`, `song`, `sfx`
 - Invalid kind → exit code 2
 
 Output: `{"status":"completed","kind":"t2v","models":["<model_name>",...]}`
