@@ -68,12 +68,12 @@ Poll for task status and result.
 
 ```bash
 # Text-to-video
-302ai video create --prompt "a cat runs across the yard" --model kling-v2
+302ai video create --prompt "a cat runs across the yard" --model doubao-seedance-2-0-260128
 # Returns: {"status":"pending","taskid":"task_xyz789",...}
 
 # Poll until done (video generation takes 1-5 minutes typically)
 302ai video fetch task_xyz789 --short
 
 # Image-to-video
-302ai video create --prompt "the person starts walking" --image "https://example.com/photo.jpg" --model kling-v2
+302ai video create --prompt "the person starts walking" --image "https://example.com/photo.jpg" --model doubao-seedance-2-0-260128
 ```

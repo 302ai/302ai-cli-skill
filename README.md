@@ -61,11 +61,11 @@ A powerful AI coding skill that lets your AI assistant understand natural langua
 
 | Module        | Supported Models                                                                                                                                                                                                    |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🎨 **Image**  | `nano-banana-2` • `gpt-image-2` • `doubao-seedream-5-0-260128` • `nano-banana-pro` • `nano-banana` • `gpt-image-1.5` • `wan2.7-image` • `wan2.7-image-pro`                                                          |
-| 🎬 **Video**  | `happyhorse-1.0` • `kling-o3` • `doubao-seedance-2-0-260128` • `wan2.7` • `official-kling-v3` • `runway-gen4` • `minimaxi-hailuo-02` • `google-veo3.1` • `google-veo3.1-pro` • `minimaxi-hailuo-2.3` • `viduq3-pro` |
+| 🎨 **Image**  | **t2i**<br>`doubao-seedream-5-0-260128` • `doubao-seedream-5-0-pro-260628` • `doubao-seedream-5-0-flash-260915` • `doubao-seedream-5-5-261028` • `gemini-2.5-flash-image` • `gemini-3-pro-image` • `gemini-3.1-flash-image-preview` • `gemini-3.1-flash-lite-image` • `gemini-nano-banana-3` • `wan2.7-image` • `wan2.7-image-pro` • `MiniMax-H3-Image` • `MiniMax-H3-Image-Highspeed` • `gpt-image-1.5-t2i` • `gpt-image-2-t2i` • `qwen-image-3.0-pro` • `gpt-image-2.5-flare-t2i` • `gpt-image-2.5-sunburst-t2i` • `gpt-image-2.6-flare-t2i` • `gpt-image-2.6-sunburst-t2i`<br>**i2i**<br>`doubao-seedream-5-0-260128` • `doubao-seedream-5-0-pro-260628` • `doubao-seedream-5-0-flash-260915` • `doubao-seedream-5-5-261028` • `gemini-2.5-flash-image` • `gemini-3-pro-image` • `gemini-3.1-flash-image-preview` • `gemini-3.1-flash-lite-image` • `gemini-nano-banana-3` • `wan2.7-image` • `wan2.7-image-pro` • `MiniMax-H3-Image` • `MiniMax-H3-Image-Highspeed` • `gpt-image-1.5-i2i` • `gpt-image-2-i2i` • `qwen-image-3.0-pro` • `gpt-image-2.5-flare-i2i` • `gpt-image-2.5-sunburst-i2i` • `gpt-image-2.6-flare-i2i` • `gpt-image-2.6-sunburst-i2i` |
+| 🎬 **Video**  | **t2v**<br>`happyhorse-1.0-t2v` • `happyhorse-1.1-t2v` • `official-kling-v3` • `kling-video-o1` • `minimax-hailuo-02` • `minimax-hailuo-2.3` • `google-veo3.1-t2v` • `doubao-seedance-2-0-260128` • `doubao-seedance-2-0-fast-260128` • `doubao-seedance-2-5-260628` • `viduq3-pro` • `wan2.7-t2v` • `wan3.0-video` • `wan3.0-video-prime` • `minimax-h3` • `minimax-h3-max`<br>**i2v**<br>`happyhorse-1.0-i2v` • `happyhorse-1.0-r2v` • `happyhorse-1.1-i2v` • `happyhorse-1.1-r2v` • `official-kling-v3` • `kling-video-o1` • `kling-o3` • `minimax-hailuo-02` • `minimax-hailuo-2.3` • `google-veo3.1-i2v` • `google-veo3.1-r2v` • `doubao-seedance-2-0-260128` • `doubao-seedance-2-0-fast-260128` • `doubao-seedance-2-5-260628` • `viduq3-pro` • `wan2.7-i2v` • `wan2.7-r2v` • `wan3.0-video` • `wan3.0-video-prime` • `minimax-h3` • `minimax-h3-max`<br>**v2v**<br>`doubao-seedance-2-0-260128` • `doubao-seedance-2-0-fast-260128` • `doubao-seedance-2-5-260628` • `wan3.0-video` • `wan3.0-video-prime` • `minimax-h3` |
 | 🗣️ **TTS**   | `tts-1-hd` • `qwen-tts-latest` • `glm-tts` • `doubao-tts` • `speech-02-hd` • `speech-1.6` • `dubbingx-tts` • `eleven_multilingual_v2`  • `gemini-2.5-flash-preview-tts`• `mureka-tts` and 32 more models            |
 | 📝 **STT**    | `whisper-1` • `gpt-4o-transcribe` • `gpt-4o-mini-transcribe` • `gpt-4o-transcribe-diarize` • `recognize` • `scribe_v1_experimental` • `scribe_v1` • `sensevoice`                                                    |
-| 🔊 **SFX**    | `kling-sfx`                                                                                                                                                                                                         |
+| 🔊 **SFX**    | `kling_text_to_audio` • `eleven_text_to_sound_v2`                                                                                                                                                                   |
 | 🧊 **3D**     | `hyper3d-rodin`                                                                                                                                                                                                     |
 | 🎵 **Music**  | `suno-v5 (fenix/crow/bluejay/auk)` • `suno-v4` • `suno-v3.5` • `minimax-music-2.5+` • `minimax-music-2.5` • `minimax-music-2.0` • `minimax-music-1.5` • `elevenlabs-music-v1`                                       |
 | 🔍 **Search** | `tavily` • `search1_search` • `search1_news` • `bocha` • `exa` • `firecrawl` • `metaso` • `unifuncs` • `perplexity`                                                                                                 |
@@ -90,7 +90,7 @@ Generate a watercolor painting of a sunset over mountains
 **Your AI assistant executes:**
 ```bash
 # Async mode (recommended) — avoids timeout
-302ai image create --prompt "watercolor painting of a sunset over mountains" --model flux-1.1-pro
+302ai image create --prompt "watercolor painting of a sunset over mountains" --model gpt-image-2-t2i
 302ai image fetch <taskid> --short
 ```
 
@@ -106,7 +106,7 @@ Make a video of a cat playing with yarn
 **Your AI assistant executes:**
 ```bash
 # Video generation takes 1–5 minutes, async only
-302ai video create --prompt "a cat playing with yarn" --model kling-v1.6-standard
+302ai video create --prompt "a cat playing with yarn" --model doubao-seedance-2-0-260128
 302ai video fetch <taskid> --short
 ```
 
@@ -219,7 +219,7 @@ Generate music for these lyrics: [your lyrics here]
 **Your AI assistant executes:**
 ```bash
 # Minimax sync mode — returns the audio URL immediately
-302ai song generate --lyrics "Your verse here\nChorus here\n..." --provider minimax --model speech-01-turbo
+302ai song generate --lyrics "Your verse here\nChorus here\n..." --provider minimax --model music-2.5@minimax
 ```
 
 **Result:** Returns a single audio URL
@@ -270,7 +270,7 @@ claude skill update github:302ai/302ai-cli-skill/.claude/skills/302ai-cli
 ### Step 2: Upgrade the CLI package
 
 ```bash
-pip install cli_302ai==1.0.5 --upgrade
+pip install cli_302ai==1.0.6 --upgrade
 ```
 
 > ⚠️ **Critical:** Both steps are required. Updating only the skill will not enable new modules such as 3D, Search, or Song. The CLI package version must match the skill version.
@@ -347,10 +347,10 @@ The assistant will:
 ### Model Selection
 
 If you do not specify a model, the CLI uses smart defaults:
-- Images: `flux-1.1-pro` (high quality)
-- Videos: `kling-v1.6-standard` (balanced)
+- Images: `doubao-seedream-5-0-260128` (see `302ai model list t2i`)
+- Videos: `happyhorse-1.0-t2v` (see `302ai model list t2v`)
 - TTS: Provider-specific defaults
-- Songs: `suno-v4` (Suno) or `speech-01` (Minimax)
+- Songs: `chirp-v3-5@suno` (Suno) or `music-2.5@minimax` (Minimax)
 
 View available models:
 ```bash

@@ -49,7 +49,7 @@ Submit an image generation task without blocking. Use `image fetch` to poll for 
 
 ```bash
 # Text-to-image (async)
-302ai image create --prompt "a cat sitting on a windowsill" --model flux-schnell
+302ai image create --prompt "a cat sitting on a windowsill" --model gpt-image-2-t2i
 # Returns: {"status":"pending","taskid":"task_abc123",...}
 
 # Image-to-image (async)
@@ -74,7 +74,7 @@ Submit an image generation task without blocking. Use `image fetch` to poll for 
 
 ```bash
 # Submit task
-TASK=$(302ai image create --prompt "a sunset over mountains" --model flux-schnell | jq -r .taskid)
+TASK=$(302ai image create --prompt "a sunset over mountains" --model gpt-image-2-t2i | jq -r .taskid)
 
 # Poll until done (typically 10-30 seconds)
 302ai image fetch $TASK --short
@@ -107,5 +107,5 @@ Same options as `image create` (without `--run_async` and `--webhook`).
 ### Example
 
 ```bash
-302ai image generate --prompt "landscape" --width 1024 --height 768 --model flux-schnell
+302ai image generate --prompt "landscape" --width 1024 --height 768 --model gpt-image-2-t2i
 ```

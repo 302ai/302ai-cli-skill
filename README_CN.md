@@ -58,11 +58,11 @@
 
 | 模块            | 支持的模型                                                                                                                                                                                                               |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🎨 **Image**  | `nano-banana-2` • `gpt-image-2` • `doubao-seedream-5-0-260128` • `nano-banana-pro` • `nano-banana` • `gpt-image-1.5` • `wan2.7-image` • `wan2.7-image-pro`                                                          |
-| 🎬 **Video**  | `happyhorse-1.0` • `kling-o3` • `doubao-seedance-2-0-260128` • `wan2.7` • `official-kling-v3` • `runway-gen4` • `minimaxi-hailuo-02` • `google-veo3.1` • `google-veo3.1-pro` • `minimaxi-hailuo-2.3` • `viduq3-pro` |
+| 🎨 **Image**  | **t2i**<br>`doubao-seedream-5-0-260128` • `doubao-seedream-5-0-pro-260628` • `doubao-seedream-5-0-flash-260915` • `doubao-seedream-5-5-261028` • `gemini-2.5-flash-image` • `gemini-3-pro-image` • `gemini-3.1-flash-image-preview` • `gemini-3.1-flash-lite-image` • `gemini-nano-banana-3` • `wan2.7-image` • `wan2.7-image-pro` • `MiniMax-H3-Image` • `MiniMax-H3-Image-Highspeed` • `gpt-image-1.5-t2i` • `gpt-image-2-t2i` • `qwen-image-3.0-pro` • `gpt-image-2.5-flare-t2i` • `gpt-image-2.5-sunburst-t2i` • `gpt-image-2.6-flare-t2i` • `gpt-image-2.6-sunburst-t2i`<br>**i2i**<br>`doubao-seedream-5-0-260128` • `doubao-seedream-5-0-pro-260628` • `doubao-seedream-5-0-flash-260915` • `doubao-seedream-5-5-261028` • `gemini-2.5-flash-image` • `gemini-3-pro-image` • `gemini-3.1-flash-image-preview` • `gemini-3.1-flash-lite-image` • `gemini-nano-banana-3` • `wan2.7-image` • `wan2.7-image-pro` • `MiniMax-H3-Image` • `MiniMax-H3-Image-Highspeed` • `gpt-image-1.5-i2i` • `gpt-image-2-i2i` • `qwen-image-3.0-pro` • `gpt-image-2.5-flare-i2i` • `gpt-image-2.5-sunburst-i2i` • `gpt-image-2.6-flare-i2i` • `gpt-image-2.6-sunburst-i2i` |
+| 🎬 **Video**  | **t2v**<br>`happyhorse-1.0-t2v` • `happyhorse-1.1-t2v` • `official-kling-v3` • `kling-video-o1` • `minimax-hailuo-02` • `minimax-hailuo-2.3` • `google-veo3.1-t2v` • `doubao-seedance-2-0-260128` • `doubao-seedance-2-0-fast-260128` • `doubao-seedance-2-5-260628` • `viduq3-pro` • `wan2.7-t2v` • `wan3.0-video` • `wan3.0-video-prime` • `minimax-h3` • `minimax-h3-max`<br>**i2v**<br>`happyhorse-1.0-i2v` • `happyhorse-1.0-r2v` • `happyhorse-1.1-i2v` • `happyhorse-1.1-r2v` • `official-kling-v3` • `kling-video-o1` • `kling-o3` • `minimax-hailuo-02` • `minimax-hailuo-2.3` • `google-veo3.1-i2v` • `google-veo3.1-r2v` • `doubao-seedance-2-0-260128` • `doubao-seedance-2-0-fast-260128` • `doubao-seedance-2-5-260628` • `viduq3-pro` • `wan2.7-i2v` • `wan2.7-r2v` • `wan3.0-video` • `wan3.0-video-prime` • `minimax-h3` • `minimax-h3-max`<br>**v2v**<br>`doubao-seedance-2-0-260128` • `doubao-seedance-2-0-fast-260128` • `doubao-seedance-2-5-260628` • `wan3.0-video` • `wan3.0-video-prime` • `minimax-h3` |
 | 🗣️ **TTS**   | `tts-1-hd` • `qwen-tts-latest` • `glm-tts` • `doubao-tts` • `speech-02-hd` • `speech-1.6` • `dubbingx-tts` • `eleven_multilingual_v2`  • `gemini-2.5-flash-preview-tts`• `mureka-tts` 等32个模型                        |
 | 📝 **STT**    | `whisper-1` • `gpt-4o-transcribe` • `gpt-4o-mini-transcribe` • `gpt-4o-transcribe-diarize` • `recognize` • `scribe_v1_experimental` • `scribe_v1` • `sensevoice`                                                    |
-| 🔊 **SFX**    | `kling-sfx`                                                                                                                                                                                                         |
+| 🔊 **SFX**    | `kling_text_to_audio` • `eleven_text_to_sound_v2`                                                                                                                                                                   |
 | 🧊 **3D**     | `hyper3d-rodin`                                                                                                                                                                                                     |
 | 🎵 **Music**  | `suno-v5 (fenix/crow/bluejay/auk)` • `suno-v4` • `suno-v3.5` • `minimax-music-2.5+` • `minimax-music-2.5` • `minimax-music-2.0` • `minimax-music-1.5` • `elevenlabs-music-v1`                                       |
 | 🔍 **Search** | `tavily` • `search1_search` • `search1_news` • `bocha` • `exa` • `firecrawl` • `metaso` • `unifuncs` • `perplexity`                                                                                                 |
@@ -88,7 +88,7 @@
 **您的 AI 助手执行：**
 ```bash
 # 异步模式（推荐）- 避免超时
-302ai image create --prompt "watercolor painting of a sunset over mountains" --model flux-1.1-pro
+302ai image create --prompt "watercolor painting of a sunset over mountains" --model gpt-image-2-t2i
 302ai image fetch <taskid> --short
 ```
 
@@ -104,7 +104,7 @@
 **您的 AI 助手执行：**
 ```bash
 # 视频生成需要 1-5 分钟，仅支持异步模式
-302ai video create --prompt "a cat playing with yarn" --model kling-v1.6-standard
+302ai video create --prompt "a cat playing with yarn" --model doubao-seedance-2-0-260128
 302ai video fetch <taskid> --short
 ```
 
@@ -217,7 +217,7 @@
 **您的 AI 助手执行：**
 ```bash
 # Minimax 同步模式 - 立即返回音频 URL
-302ai song generate --lyrics "您的主歌在这里\n副歌在这里\n..." --provider minimax --model speech-01-turbo
+302ai song generate --lyrics "您的主歌在这里\n副歌在这里\n..." --provider minimax --model music-2.5@minimax
 ```
 
 **结果：** 返回单个音频 URL
@@ -268,7 +268,7 @@ claude skill update github:302ai/302ai-cli-skill/.claude/skills/302ai-cli
 ### 步骤 2：升级 CLI 包
 
 ```bash
-pip install cli_302ai==1.0.5 --upgrade
+pip install cli_302ai==1.0.6 --upgrade
 ```
 
 > ⚠️ **关键：** 两步都是必需的。仅更新 skill 不会启用 3D、搜索或 Song 等新模块。CLI 包版本必须与 skill 版本匹配。
@@ -345,10 +345,10 @@ ai302-cli/
 ### 模型选择
 
 如果您不指定模型，CLI 使用智能默认值：
-- 图片：`flux-1.1-pro`（高质量）
-- 视频：`kling-v1.6-standard`（平衡）
+- 图片：`doubao-seedream-5-0-260128`（可通过 `302ai model list t2i` 查看）
+- 视频：`happyhorse-1.0-t2v`（可通过 `302ai model list t2v` 查看）
 - TTS：提供商特定默认值
-- 歌曲：`suno-v4`（Suno）或 `speech-01`（Minimax）
+- 歌曲：`chirp-v3-5@suno`（Suno）或 `music-2.5@minimax`（Minimax）
 
 查看可用模型：
 ```bash

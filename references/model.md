@@ -84,10 +84,10 @@ Field meanings:
 302ai model list t2i
 
 # Set a default model so you don't need --model every time
-302ai model set t2i flux-schnell
+302ai model set t2i gpt-image-2-t2i
 
 # Check what parameters a model accepts
-302ai model params flux-schnell
+302ai model params gpt-image-2-t2i
 
 # Get a random video model
 302ai model get t2v --random
